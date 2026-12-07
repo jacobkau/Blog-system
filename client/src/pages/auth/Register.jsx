@@ -61,7 +61,7 @@ const Register = () => {
           '',
           'Best regards,',
           'The Witty Highbrow Technologies Team',
-          `© ${new Date().getFullYear()} wittyhighbrowtechnologies.com`,
+          `© ${new Date().getFullYear()} https://blog-system-ochre.vercel.app/`,
         ].join('\n'),
       };
 
